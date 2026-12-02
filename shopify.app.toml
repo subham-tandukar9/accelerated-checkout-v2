@@ -1,7 +1,7 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
 client_id = "1dcf225f001a0fd56bd852569baced5c"
-application_url = "https://example.com"
+application_url = "https://accelerated-checkout-v2.vercel.app"
 embedded = true
 name = "accelerated-checkout-v2"
 
@@ -10,7 +10,7 @@ name = "accelerated-checkout-v2"
 scopes = "write_app_proxy,unauthenticated_read_checkouts,unauthenticated_write_checkouts,read_orders,read_products"
 
 [app_proxy]
-url = "/apps/buy-now"
+url = "https://accelerated-checkout-v2.vercel.app/apps/buy-now"
 subpath = "buy-now"
 prefix = "apps"
 
@@ -30,7 +30,7 @@ api_version = "2027-01"
   topics = [ "app/scopes_update" ]
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://accelerated-checkout-v2.vercel.app/api/auth" ]
 
 [build]
 automatically_update_urls_on_dev = true
